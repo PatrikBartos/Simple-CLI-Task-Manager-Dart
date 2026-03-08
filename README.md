@@ -25,10 +25,10 @@ Every change (create, edit, delete) updates the file so that tasks persist betwe
 
 Project Structure
 .
-├── cli.dart
-├── task_manager_class.dart
-├── functions.dart
-└── tasks.json
+cli.dart
+task_manager_class.dart
+functions.dart
+tasks.json
 
 cli.dart – Entry point and CLI loop
 
